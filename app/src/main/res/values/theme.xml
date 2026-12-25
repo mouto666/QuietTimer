@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">晚安暂停</string>
+    <string name="video_title">晚安暂停 · 前台视频</string>
+    <string name="video_description">可选功能。到点后，若红果或哔哩哔哩仍在前台且检测到媒体播放，会尝试返回桌面。只核对活动窗口的应用和窗口编号，不读取文字，不截图，不上传数据。</string>
+    <color name="icon_bg">#141414</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FF9F0A</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorPrimary">#1C1C1E</item>
+        <item name="android:colorPrimaryDark">#000000</item>
+    </style>
+</resources>
