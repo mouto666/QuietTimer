@@ -1,0 +1,16 @@
+.gradle/
+.local/
+.idea/
+build/
+app/build/
+local.properties
+*.p12
+*.jks
+*.keystore
+*.password
+*.apk
+*.idsig
+
+!downloads/QuietTimer-1.3.0.apk
+__pycache__/
+*.pyc
